@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="page-head">
+    <div>
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-sub">Gym management demo: plans and their memberships.</p>
+    </div>
+</div>
+
+<div class="grid-cards">
+    <div class="card-r card-pad">
+        <h2 class="plan-name">Plans</h2>
+        <p class="plan-desc">Activate or deactivate a plan, and edit its price and duration.</p>
+        <a class="btn-r btn-primary-r" asp-controller="Plan" asp-action="Index"><i class="bi bi-tags"></i> Open plans</a>
+    </div>
+</div>
